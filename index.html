@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; font-src 'self'; script-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="description" content="Todos os canais de Marcos Zero BR: lives, gameplays, cortes e comunidade.">
+  <meta property="og:title" content="Marcos Zero BR | Links">
+  <meta property="og:description" content="PC, emulador e recomp. Zerando a biblioteca, um jogo por vez.">
+  <meta property="og:image" content="https://marcos-zero-br-links.fantasticporpoise5.chatgpt.site/avatar.png">
+  <meta property="og:url" content="https://marcos-zero-br-links.fantasticporpoise5.chatgpt.site/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://marcos-zero-br-links.fantasticporpoise5.chatgpt.site/">
+  <title>Marcos Zero BR | Links</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070b14;
+      --surface: rgba(15, 23, 42, .85);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --violet: #7c3aed;
+      --violet-glow: #a855f7;
+      --cyan: #22d3ee;
+      --cyan-glow: #06b6d4;
+      --border: rgba(148, 163, 184, .15);
+      --border-glow: rgba(168, 85, 247, .35);
+    }
+    * { box-sizing: border-box; }
+    @font-face { font-family: 'Bahnschrift'; src: local('Bahnschrift'); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Bahnschrift, "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 60% 50% at 10% 0%, rgba(124, 58, 237, .18), transparent 40%),
+        radial-gradient(ellipse 50% 40% at 90% 80%, rgba(34, 211, 238, .10), transparent 35%),
+        var(--bg);
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .08;
+      background-image:
+        linear-gradient(var(--border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: linear-gradient(to bottom, black, transparent 70%);
+    }
+    a { color: inherit; }
+    main {
+      width: min(100% - 32px, 680px);
+      margin: 0 auto;
+      padding: 64px 0 40px;
+      position: relative;
+    }
+    header { text-align: center; margin-bottom: 36px; position: relative; }
+    .avatar-frame {
+      width: 170px;
+      height: 170px;
+      margin: 0 auto 22px;
+      position: relative;
+      border-radius: 50%;
+      /* anel neon violeta/ciano */
+      background:
+        conic-gradient(from 210deg at 50% 50%,
+          transparent 0deg,
+          var(--violet-glow) 60deg,
+          var(--cyan-glow) 180deg,
+          transparent 300deg,
+          transparent 360deg) padding-box,
+        var(--bg) border-box;
+      padding: 4px;
+      box-shadow:
+        0 0 60px rgba(168, 85, 247, .45),
+        0 0 100px rgba(6, 182, 212, .25),
+        inset 0 0 40px rgba(168, 85, 247, .15);
+      animation: pulse-ring 4s ease-in-out infinite;
+    }
+    @keyframes pulse-ring {
+      0%, 100% { box-shadow: 0 0 60px rgba(168, 85, 247, .45), 0 0 100px rgba(6, 182, 212, .25), inset 0 0 40px rgba(168, 85, 247, .15); }
+      50% { box-shadow: 0 0 80px rgba(168, 85, 247, .65), 0 0 130px rgba(6, 182, 212, .35), inset 0 0 50px rgba(168, 85, 247, .25); }
+    }
+    .avatar {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(148, 163, 184, .08);
+    }
+    /* brackets decorativos no header */
+    header::before,
+    header::after {
+      content: "";
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      border: 2px solid var(--violet-glow);
+      opacity: .7;
+      pointer-events: none;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    header::before {
+      left: max(16px, calc(50% - 360px));
+      border-right: none;
+      border-bottom: none;
+      border-radius: 6px 0 0 0;
+    }
+    header::after {
+      right: max(16px, calc(50% - 360px));
+      border-left: none;
+      border-top: none;
+      border-radius: 0 6px 0 0;
+    }
+    .eyebrow { margin: 0 0 8px; color: var(--cyan); font-size: .7rem; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(2.1rem, 9vw, 3rem); line-height: 1; letter-spacing: .03em; text-transform: uppercase; font-weight: 800; }
+    h1 span { color: var(--cyan); }
+    .handle { display: inline-block; margin-top: 12px; color: var(--muted); font-size: .95rem; font-weight: 500; letter-spacing: .02em; }
+    .bio { max-width: 460px; margin: 18px auto 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+    .bio strong { color: var(--text); font-weight: 600; }
+    nav { display: grid; gap: 13px; }
+    .link {
+      --accent: var(--cyan);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-height: 80px;
+      padding: 16px 20px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--surface);
+      box-shadow:
+        0 10px 30px rgba(0, 0, 0, .25),
+        inset 0 1px 0 rgba(148, 163, 184, .06);
+      text-decoration: none;
+      backdrop-filter: blur(16px);
+      transition: transform .22s ease, border-color .22s ease, background .22s ease, box-shadow .22s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .link::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      padding: 1px;
+      background: linear-gradient(135deg, var(--accent), transparent 60%, var(--accent));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0;
+      transition: opacity .22s ease;
+    }
+    a.link:hover { transform: translateY(-3px); border-color: var(--accent); background: rgba(20, 28, 48, .98); box-shadow: 0 16px 40px rgba(0, 0, 0, .35), 0 0 30px color-mix(in srgb, var(--accent) 30%, transparent); }
+    a.link:hover::before { opacity: 1; }
+    a.link:focus-visible { outline: 3px solid var(--cyan); outline-offset: 5px; }
+    .icon {
+      display: grid;
+      place-items: center;
+      flex: 0 0 48px;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 14%, transparent);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 25%, transparent);
+    }
+    .icon svg { width: 26px; height: 26px; fill: currentColor; }
+    .icon .kick { font-size: 1.6rem; font-weight: 800; letter-spacing: -.1em; }
+    .copy { min-width: 0; flex: 1; }
+    .name { display: block; font-size: 1.1rem; font-weight: 700; letter-spacing: .01em; }
+    .description { display: block; margin-top: 4px; color: var(--muted); font-size: .86rem; line-height: 1.35; }
+    .arrow { color: var(--muted); font-size: 1.5rem; transition: transform .22s ease, color .22s ease; }
+    a.link:hover .arrow { color: var(--accent); transform: translateX(5px); }
+    .twitch { --accent: #a970ff; }
+    .youtube { --accent: #ff4d5e; }
+    .tiktok { --accent: #25f4ee; }
+    .instagram { --accent: #f064a5; }
+    .kick-link { --accent: #53fc18; }
+    .x-link { --accent: #f8fafc; }
+    .discord { --accent: #8b9dff; }
+    .disabled { opacity: .65; pointer-events: none; }
+    .disabled .icon { box-shadow: inset 0 0 0 1px var(--border); }
+    .status {
+      flex: none;
+      padding: 5px 11px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: .65rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      background: color-mix(in srgb, var(--surface) 80%, transparent);
+    }
+    footer { margin-top: 34px; text-align: center; color: var(--muted); font-size: .82rem; line-height: 1.7; }
+    footer strong { color: var(--text); font-weight: 600; }
+    @media (max-width: 480px) {
+      main { padding-top: 44px; }
+      .avatar-frame { width: 140px; height: 140px; padding: 3px; }
+      .link { min-height: 72px; padding: 14px 16px; gap: 14px; }
+      .icon { width: 44px; height: 44px; border-radius: 12px; }
+      .icon svg { width: 24px; height: 24px; }
+      .description { font-size: .8rem; }
+      header::before,
+      header::after { width: 20px; height: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .avatar-frame { box-shadow: 0 0 60px rgba(168, 85, 247, .45), 0 0 100px rgba(6, 182, 212, .25), inset 0 0 40px rgba(168, 85, 247, .15); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="avatar-frame">
+        <img class="avatar" src="avatar.png" width="1254" height="1254" alt="Foto de Marcos Zero BR">
+      </div>
+      <p class="eyebrow">Games sem enrolação</p>
+      <h1>Marcos <span>Zero BR</span></h1>
+      <span class="handle">@marcoszerobr</span>
+      <p class="bio"><strong>PC, emulador e recomp.</strong><br>Zerando a biblioteca, um jogo por vez.</p>
+    </header>
+
+    <nav aria-label="Redes sociais de Marcos Zero BR">
+      <a class="link twitch" href="https://twitch.tv/marcoszerobr" target="_blank" rel="noopener noreferrer" aria-label="Assistir às lives na Twitch (abre em nova aba)">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.3 2 3 5.3v14.6h4.8V23h2.7l2.7-3.1h4L21 16V2H4.3Zm14.9 13-2.1 2.4h-3.4l-2.7 2.7v-2.7H6.4V3.8h12.8V15ZM16.4 7.2v4.8h-1.8V7.2h1.8Zm-4.8 0v4.8H9.8V7.2h1.8Z"/></svg></span>
+        <span class="copy"><span class="name">Twitch</span><span class="description">Acompanhe as lives ao vivo</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link youtube" href="https://youtube.com/@marcoszerobr" target="_blank" rel="noopener noreferrer" aria-label="Ver vídeos e lives no YouTube (abre em nova aba)">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2ZM9.7 15.3V8.7l5.8 3.3-5.8 3.3Z"/></svg></span>
+        <span class="copy"><span class="name">YouTube</span><span class="description">Lives, gameplays e cortes</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link tiktok" href="https://tiktok.com/@marcoszerobr" target="_blank" rel="noopener noreferrer" aria-label="Ver cortes no TikTok (abre em nova aba)">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v14.7a3.2 3.2 0 1 1-2.5-3.1V10.3a6.5 6.5 0 1 0 5.7 6.4V8.5A8.6 8.6 0 0 0 21 9.7V6.5a5.4 5.4 0 0 1-4.4-4.5Z"/></svg></span>
+        <span class="copy"><span class="name">TikTok</span><span class="description">Os melhores momentos em cortes</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a class="link instagram" href="https://instagram.com/marcoszerobr" target="_blank" rel="noopener noreferrer" aria-label="Seguir no Instagram (abre em nova aba)">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.2 2h9.6A5.2 5.2 0 0 1 22 7.2v9.6a5.2 5.2 0 0 1-5.2 5.2H7.2A5.2 5.2 0 0 1 2 16.8V7.2A5.2 5.2 0 0 1 7.2 2Zm-.2 2A3.1 3.1 0 0 0 4 7.1v9.8A3.1 3.1 0 0 0 7 20h9.8a3.1 3.1 0 0 0 3.2-3.1V7.1A3.1 3.1 0 0 0 16.9 4H7Zm10 1.5a1.2 1.2 0 1 1 0 2.5 1.2 1.2 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></span>
+        <span class="copy"><span class="name">Instagram</span><span class="description">Reels, novidades e bastidores</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <div class="link kick-link disabled" role="link" aria-disabled="true" aria-label="Kick, canal em breve">
+        <span class="icon" aria-hidden="true"><span class="kick">K</span></span>
+        <span class="copy"><span class="name">Kick</span><span class="description">Canal reservado para futuras lives</span></span><span class="status">Em breve</span>
+      </div>
+
+      <a class="link x-link" href="https://x.com/marcoszerobr" target="_blank" rel="noopener noreferrer" aria-label="Seguir no X, antigo Twitter (abre em nova aba)">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L1.3 2h6.4l4.4 5.9L18.9 2Zm-1.1 18h1.7L7.1 3.8H5.3L17.8 20Z"/></svg></span>
+        <span class="copy"><span class="name">X / Twitter</span><span class="description">Avisos de live e novidades</span></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <div class="link discord disabled" role="link" aria-disabled="true" aria-label="Discord, convite em breve">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.5 5.3A17 17 0 0 0 15.3 4l-.5 1a15 15 0 0 0-5.6 0l-.5-1a17 17 0 0 0-4.2 1.3A18 18 0 0 0 1.8 17a17 17 0 0 0 5.2 2.6l1.1-1.7-1.8-.9.4-.3a12 12 0 0 0 10.6 0l.4.3-1.8.9 1.1 1.7A17 17 0 0 0 22.2 17a18 18 0 0 0-2.7-11.7ZM8.7 14.8c-1 0-1.8-1-1.8-2.2s.8-2.2 1.8-2.2 1.9 1 1.8 2.2c0 1.2-.8 2.2-1.8 2.2Zm6.6 0c-1 0-1.8-1-1.8-2.2s.8-2.2 1.8-2.2 1.9 1 1.8 2.2c0 1.2-.8 2.2-1.8 2.2Z"/></svg></span>
+        <span class="copy"><span class="name">Discord</span><span class="description">Nossa comunidade</span></span><span class="status">Em breve</span>
+      </div>
+    </nav>
+
+    <footer><strong>Um jogo por vez. Até o último crédito.</strong><br>Todos os links oficiais em um só lugar.</footer>
+  </main>
+</body>
+</html>
